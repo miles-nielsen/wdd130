@@ -321,7 +321,7 @@ header .container.inner {
 /* Footer */
 
 footer {
-    background: var(--green-light);
+    background: #D7d9c0;
     min-height: 59px;
     padding-inline: 20px;
     display: flex;
@@ -333,7 +333,7 @@ footer {
 
 footer p {
     margin: 0;
-    color: var(--green-gray);
+    color: #858c98;
     font-size: 12px;
 }
 
@@ -344,7 +344,7 @@ footer nav {
 
 footer a {
     margin-left: 0;
-    color: var(--green-dark);
+    color: #5D7259;
     font-size: 12px;
     text-decoration: none;
 }
