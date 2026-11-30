@@ -305,7 +305,6 @@ header {
     border-bottom: 2px solid #A0AA92;
 }
 
-/* Correctly target the container inside the header */
 header .container.inner {
     width: min(var(--container-width), calc(100% - 100px));
     max-width: var(--container-width);
@@ -329,7 +328,6 @@ footer {
     justify-content: space-between;
     gap: 20px;
 }
-
 
 footer p {
     margin: 0;
