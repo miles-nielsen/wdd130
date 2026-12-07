@@ -18,6 +18,9 @@ nav {
     color: #041536;
     padding: 20px;
 }
+.nt:hover {
+    color:#1656d6
+}
 .logo {
     width: 250px;
     height: 80px;
@@ -230,4 +233,19 @@ footer {
 }
 #about_hero {
     margin-bottom: 80px;
+}
+#hero {
+    margin-left: 5%;
+}
+#hero-box {
+    position: relative;
+    right: 40px;
+}
+.button {
+    position: relative;
+    bottom: 55px;
+}
+.find_home {
+    margin-left: 5%;
+    margin-right: 5%;
 }
