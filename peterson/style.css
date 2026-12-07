@@ -153,10 +153,15 @@ p {
     position: relative; 
     left: 52%;
     top: 60%;
+     height: 40px;
 }
 #button4 {
     position: relative;
     left: 43%;
+    background-color: black;
+    color: white;
+    height: 40px;
+
 }
 footer {
     font-size: .75em;
